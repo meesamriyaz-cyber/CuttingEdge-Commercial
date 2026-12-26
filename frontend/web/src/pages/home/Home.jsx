@@ -1250,18 +1250,17 @@ export default function Home() {
                 <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
                   <div>
                     <h2 className="text-2xl font-bold text-slate-900 dark:text-white sm:text-3xl">
-                      Services from{" "}
                       <span className="relative inline-block bg-gradient-to-r from-cyan-700 via-cyan-600 to-orange-500 bg-clip-text font-extrabold tracking-tight text-transparent drop-shadow-sm dark:from-cyan-300 dark:via-cyan-200 dark:to-orange-300">
-                        XAD InfoTech Solutions
-                      </span>
+                        Premium Services from XAD Infotech Solutions
+                     </span>
                     </h2>
                     <p className="mt-2 text-xs font-bold uppercase tracking-[0.18em] text-cyan-700 dark:text-cyan-300">
-                      20+ Years of IT Service Experience in J&K
+                    15+ Years of IT Service Experience in J&K
                     </p>
                     <p className="mt-3 max-w-4xl text-sm leading-relaxed text-slate-600 dark:text-slate-300">
                       <span className="font-semibold text-slate-800 dark:text-slate-100">Technology backed by experience.</span>{" "}
-                      Cutting Edge combines trusted product supply with the 20+ years of IT service expertise of
-                      <span className="font-semibold text-slate-800 dark:text-slate-100"> XAD InfoTech Solutions</span>,
+                      Cutting Edge combines trusted product supply with the 15+ years of IT service expertise of
+                      <span className="font-semibold text-slate-800 dark:text-slate-100"> XAD Infotech Solutions</span>,
                       delivering support from installation and deployment through maintenance, repairs, and beyond.
                     </p>
                   </div>
