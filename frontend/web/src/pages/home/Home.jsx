@@ -213,13 +213,6 @@ const SERVICE_PREVIEWS = [
   },
 ];
 
-const GUEST_PROCESS_STEPS = [
-  "Browse",
-  "Sign in",
-  "Order or enquire",
-  "Track updates",
-];
-
 const CATEGORY_PROMPTS = [
   "Computers",
   "Laptops",
@@ -1256,99 +1249,89 @@ export default function Home() {
               <div className="relative z-10">
                 <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
                   <div>
-                    <span className="signal-chip inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-xs font-semibold uppercase tracking-wide">
-                      Professional Services
-                    </span>
-                    <h2 className="mt-3 text-2xl font-bold text-slate-900 dark:text-white sm:text-3xl">
-                      Support that keeps work moving
+                    <h2 className="text-2xl font-bold text-slate-900 dark:text-white sm:text-3xl">
+                      <span className="relative inline-block bg-gradient-to-r from-cyan-700 via-cyan-600 to-orange-500 bg-clip-text font-extrabold tracking-tight text-transparent drop-shadow-sm dark:from-cyan-300 dark:via-cyan-200 dark:to-orange-300">
+                        Premium Services from XAD Infotech Solutions
+                     </span>
                     </h2>
-                    <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-                      Pick a service, send the requirement, and track follow-up from one place.
+                    <p className="mt-2 text-xs font-bold uppercase tracking-[0.18em] text-cyan-700 dark:text-cyan-300">
+                    15+ Years of IT Service Experience in J&K
+                    </p>
+                    <p className="mt-3 max-w-4xl text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                      <span className="font-semibold text-slate-800 dark:text-slate-100">Technology backed by experience.</span>{" "}
+                      Cutting Edge combines trusted product supply with the 15+ years of IT service expertise of
+                      <span className="font-semibold text-slate-800 dark:text-slate-100"> XAD Infotech Solutions</span>,
+                      delivering support from installation and deployment through maintenance, repairs, and beyond.
                     </p>
                   </div>
-                  <Button
-                    variant="secondary"
+                  <Link
                     to="/services"
-                    className="self-start md:self-auto"
+                    className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg border border-slate-200 bg-white/80 px-4 py-3 text-sm font-bold text-slate-800 shadow-sm backdrop-blur transition hover:-translate-y-0.5 hover:border-cyan-300 hover:text-cyan-700 dark:border-slate-700 dark:bg-slate-900/70 dark:text-slate-100 dark:hover:border-cyan-700 dark:hover:text-cyan-300"
                   >
                     Explore Services
-                    <ArrowRight size={16} />
-                  </Button>
+                    <ArrowRight className="h-4 w-4" />
+                  </Link>
                 </div>
 
-                <div className="mt-5 grid gap-4 md:grid-cols-2">
-                  {SERVICE_PREVIEWS.map((service) => (
-                    <Link
-                      key={service.title}
-                      to="/services"
-                      className="group grid gap-4 rounded-lg border border-slate-200/80 bg-white/72 p-4 shadow-sm backdrop-blur transition hover:-translate-y-0.5 hover:border-cyan-300 hover:bg-white/88 dark:border-cyan-950/50 dark:bg-slate-950/35 dark:hover:border-cyan-800 sm:grid-cols-[132px_1fr]"
-                    >
-                      <img
-                        src={service.image}
-                        alt={service.title}
-                        className="h-28 w-full rounded-lg object-cover"
-                      />
-                      <div className="min-w-0 self-center">
-                        <h3 className="text-base font-bold text-slate-950 group-hover:text-cyan-700 dark:text-white dark:group-hover:text-cyan-300">
-                          {service.title}
-                        </h3>
-                        <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-                          {service.description}
-                        </p>
-                        <div className="mt-3 flex flex-wrap gap-2">
-                          {service.tags.map((tag) => (
-                            <span
-                              key={tag}
-                              className="rounded-full border border-cyan-200/70 bg-cyan-50/70 px-2.5 py-1 text-xs font-semibold text-cyan-800 dark:border-cyan-900/50 dark:bg-cyan-950/25 dark:text-cyan-200"
-                            >
-                              {tag}
-                            </span>
-                          ))}
-                        </div>
-                      </div>
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            </Motion.section>
-
-            <Motion.section
-              data-section
-              className="hero-shell w-[90%] max-w-7xl mx-auto rounded-lg p-5 sm:p-6 lg:p-7"
-              variants={containerVariants}
-            >
-              <div className="relative z-10 grid gap-5 lg:grid-cols-[0.75fr_1.25fr] lg:items-center">
-                <div>
-                  <span className="signal-chip inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-xs font-semibold uppercase tracking-wide">
-                    Simple Process
-                  </span>
-                  <h2 className="mt-3 text-2xl font-bold text-slate-900 dark:text-white sm:text-3xl">
-                    Clear next steps
-                  </h2>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-                    A short flow for products, services, enquiries, and updates.
-                  </p>
-                </div>
-                <div className="grid gap-3 sm:grid-cols-4">
-                  {GUEST_PROCESS_STEPS.map((step, index) => (
-                    <div
-                      key={step}
-                      className="rounded-lg border border-slate-200/80 bg-white/72 p-3 shadow-sm backdrop-blur dark:border-cyan-950/50 dark:bg-slate-950/35"
-                    >
-                      <div className="flex items-center gap-2">
-                        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-slate-950 text-sm font-bold text-white dark:bg-cyan-500 dark:text-slate-950">
-                          {index + 1}
+                <div className="mt-5 rounded-lg border border-cyan-200/80 bg-gradient-to-r from-cyan-50/80 via-white/80 to-orange-50/60 p-4 shadow-md shadow-cyan-900/10 dark:border-cyan-900/50 dark:from-cyan-950/25 dark:via-slate-950/45 dark:to-orange-950/15 dark:shadow-black/20">
+                  <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
+                    <span className="shrink-0 text-sm font-extrabold uppercase tracking-[0.12em] text-cyan-800 drop-shadow-sm dark:text-cyan-200">
+                      Authorised Service Centre for
+                    </span>
+                    <div className="flex flex-wrap items-center gap-2">
+                      {["DELL", "HP", "ASUS", "Lenovo", "TVS-E", "Canon"].map((brand) => (
+                        <span
+                          key={brand}
+                          className="rounded-full border border-white/80 bg-white/90 px-3 py-1.5 text-xs font-extrabold tracking-wide text-slate-800 shadow-sm shadow-slate-900/10 dark:border-slate-700 dark:bg-slate-900/80 dark:text-slate-100 dark:shadow-black/20"
+                        >
+                          {brand}
                         </span>
-                        <CheckCircle2 size={17} className="text-orange-600 dark:text-orange-300" />
-                      </div>
-                      <p className="mt-3 text-sm font-bold text-slate-800 dark:text-slate-100">
-                        {step}
-                      </p>
+                      ))}
+                      <span className="rounded-full border border-orange-200/80 bg-orange-50/90 px-3 py-1.5 text-xs font-bold text-orange-700 shadow-sm dark:border-orange-900/50 dark:bg-orange-950/30 dark:text-orange-300">
+                        + more
+                      </span>
                     </div>
-                  ))}
+                  </div>
+                </div>
+
+                <div className="mt-5">
+                  <div className="grid gap-4 md:grid-cols-2">
+                    {SERVICE_PREVIEWS.map((service) => (
+                      <Link
+                        key={service.title}
+                        to="/services"
+                        className="group grid gap-4 rounded-lg border border-slate-200/80 bg-white/72 p-4 shadow-sm backdrop-blur transition hover:-translate-y-0.5 hover:border-cyan-300 hover:bg-white/88 dark:border-cyan-950/50 dark:bg-slate-950/35 dark:hover:border-cyan-800 sm:grid-cols-[132px_1fr]"
+                      >
+                        <img
+                          src={service.image}
+                          alt={service.title}
+                          className="h-28 w-full rounded-lg object-cover"
+                        />
+                        <div className="min-w-0 self-center">
+                          <h3 className="text-base font-bold text-slate-950 group-hover:text-cyan-700 dark:text-white dark:group-hover:text-cyan-300">
+                            {service.title}
+                          </h3>
+                          <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                            {service.description}
+                          </p>
+                          <div className="mt-3 flex flex-wrap gap-2">
+                            {service.tags.map((tag) => (
+                              <span
+                                key={tag}
+                                className="rounded-full border border-cyan-200/70 bg-cyan-50/70 px-2.5 py-1 text-xs font-semibold text-cyan-800 dark:border-cyan-900/50 dark:bg-cyan-950/25 dark:text-cyan-200"
+                              >
+                                {tag}
+                              </span>
+                            ))}
+                          </div>
+                        </div>
+                      </Link>
+                    ))}
+                  </div>
                 </div>
               </div>
             </Motion.section>
+
           </>
         )}
       </Motion.div>
